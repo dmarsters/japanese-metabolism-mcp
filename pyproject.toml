@@ -3,7 +3,7 @@ name = "metabolism-visual-vocabulary-mcp"
 version = "0.1.0"
 description = "Japanese Metabolism architectural visual vocabulary MCP server - categorical decomposition for prompt enhancement"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["numpy"]
 
 [build-system]
 requires = ["hatchling"]
